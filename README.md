@@ -1,4 +1,4 @@
-# CNN Model
+# RNN Model
 ## Dataset
 The dataset used is Daily Weather Dataset from Kaggle.
 ## Preprocessing
